@@ -10,7 +10,7 @@ export default function FormSurvey() {
   // console.log(form)
   function action(data) {
     dispatch(addData(data));
-    reset;
+    reset()
   }
   return (
     <main className="px-[30%] py-[5%] bg-violet-50 accent-violet-500">

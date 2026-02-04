@@ -26,7 +26,7 @@ export default function TableSurvey() {
                     <td className="p-1 border">{item.age}</td>
                     <td className="p-1 border">{item.gender}</td>
                     <td className="p-1 border">{item.smoker}</td>
-                    <td className="p-1 border">{item.cigarette.join(",")}</td>
+                    <td className="p-1 border">{item.cigarette?.length ? item.cigarette.join(", ") : "-"}</td>
                     <td className="p-1 border"> <button onClick={()=> dispatch(deleteData(item.id))} className="text-red-600 font-bold cursor-pointer">Delete</button></td>
                 </tr>
             })}
